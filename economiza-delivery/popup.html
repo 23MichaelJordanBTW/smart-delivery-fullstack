@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body { width: 330px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; padding: 15px; color: #333; }
+    h3 { margin-top: 0; color: #ff5722; text-align: center; }
+    .busca-container { display: flex; flex-direction: column; gap: 8px; margin-bottom: 15px; }
+    .linha-inputs { display: flex; gap: 5px; }
+    input { flex: 1; padding: 8px; border: 1px solid #ccc; border-radius: 4px; }
+    #campo-numero { max-width: 80px; }
+    button { padding: 10px; background: #ff5722; color: white; border: none; border-radius: 4px; cursor: pointer; font-weight: bold; transition: 0.2s; }
+    button:hover { background: #e64a19; }
+    #status { font-size: 13px; text-align: center; margin-bottom: 10px; }
+    #area-resultado { display: none; }
+    .item-lista { background: #f9f9f9; padding: 10px; border-radius: 5px; margin-bottom: 8px; font-size: 13px; border: 1px solid #eee; }
+    .destaque-ifood { border-left: 4px solid #ea1d2c; }
+    .destaque-rappi { border-left: 4px solid #ff441f; }
+    .destaque-keeta { border-left: 4px solid #fbd900; }
+    .detalhe-taxa { font-size: 11px; color: #666; margin-top: 4px; }
+    .vencedor { margin-top: 15px; padding: 10px; border-radius: 5px; background-color: #d4edda; color: #155724; border: 1px solid #c3e6cb; text-align: center; }
+  </style>
+</head>
+<body>
+  <h3>🍔 Smart Buscador</h3>
+  
+  <div class="busca-container">
+    <div class="linha-inputs">
+      <input type="text" id="campo-busca" placeholder="O que vamos comer?">
+      <input type="number" id="campo-numero" placeholder="Nº Casa">
+    </div>
+    <button id="btn-buscar">Buscar o mais barato</button>
+  </div>
+
+  <div id="status"></div>
+  <div id="area-resultado"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
